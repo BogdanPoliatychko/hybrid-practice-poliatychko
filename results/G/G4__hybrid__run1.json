@@ -1,0 +1,108 @@
+{
+ "problem": "G4",
+ "pipeline": "hybrid",
+ "run": 1,
+ "model": "qwen2.5:3b",
+ "timestamp": "2026-11-23T21:39:32",
+ "answer": {
+  "status": "unique",
+  "solution": {
+   "Anhelina": 14,
+   "Borys": 17,
+   "Valeriia": 8,
+   "Hryhorii": 5,
+   "Diana": 11
+  },
+  "objective": null
+ },
+ "trace": {
+  "attempts": [
+   {
+    "ir": {
+     "world_facts": [
+      "Exact allowed ages are 5, 8, 11, 14, 17; smallest is 5."
+     ],
+     "mapping": {},
+     "variables": {
+      "Anhelina": {
+       "values": [
+        5,
+        8,
+        11,
+        14,
+        17
+       ]
+      },
+      "Borys": {
+       "values": [
+        5,
+        8,
+        11,
+        14,
+        17
+       ]
+      },
+      "Valeriia": {
+       "values": [
+        5,
+        8,
+        11,
+        14,
+        17
+       ]
+      },
+      "Hryhorii": {
+       "values": [
+        5,
+        8,
+        11,
+        14,
+        17
+       ]
+      },
+      "Diana": {
+       "values": [
+        5,
+        8,
+        11,
+        14,
+        17
+       ]
+      }
+     },
+     "all_different": [
+      [
+       "Anhelina",
+       "Borys",
+       "Valeriia",
+       "Hryhorii",
+       "Diana"
+      ]
+     ],
+     "constraints": [
+      "Borys == Diana + 6",
+      "Hryhorii == 5",
+      "Valeriia < Diana"
+     ]
+    },
+    "errors": []
+   }
+  ],
+  "family": "numeric",
+  "solver": {
+   "status": "unique",
+   "n_solutions": 1,
+   "objective": null,
+   "first_solution": {
+    "Anhelina": 14,
+    "Borys": 17,
+    "Valeriia": 8,
+    "Hryhorii": 5,
+    "Diana": 11
+   }
+  }
+ },
+ "error": null,
+ "seconds": 3.0,
+ "llm_calls": 1
+}

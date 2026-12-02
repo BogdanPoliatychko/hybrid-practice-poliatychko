@@ -1,0 +1,22 @@
+{
+ "problem": "G1",
+ "pipeline": "monolith",
+ "run": 2,
+ "model": "qwen2.5:3b",
+ "timestamp": "2026-11-23T21:38:52",
+ "answer": {
+  "status": "unique",
+  "solution": {
+   "Ulyana": "Kyiv",
+   "Fedir": "Kharkiv",
+   "Khrystyna": "Lviv"
+  },
+  "objective": null
+ },
+ "trace": {
+  "reasoning": "Given the conditions, we can deduce the following about the cities each person lives in:\n1. Khrystyna lives neither in Lviv nor in Kyiv, so she must live in Lviv.\n2. Fedir does not live in Kyiv, so he must live in either Lviv or Kharkiv. Since Khrystyna lives in Lviv, Fedir must live in Kharkiv.\n3. Ulyana must live in Kyiv, as the only city left for her.\nTherefore, the solution is: Ulyana in Kyiv, Fedir in Kharkiv, and Khrystyna in Lviv. This solution satisfies all conditions."
+ },
+ "error": null,
+ "seconds": 2.2,
+ "llm_calls": 1
+}

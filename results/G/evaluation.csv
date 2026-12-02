@@ -1,0 +1,21 @@
+problem,title,pipeline,run,correct,status,expected_status,match_pct,llm_calls,seconds,reason
+G1,Three cities,hybrid,1,True,unique,unique,100,2,4.9,
+G1,Three cities,hybrid,2,True,unique,unique,100,2,4.6,
+G1,Three cities,monolith,1,False,unique,unique,33,1,4.6,solution differs (33% of values correct)
+G1,Three cities,monolith,2,False,unique,unique,33,1,2.2,solution differs (33% of values correct)
+G2,Knights and knaves (6),hybrid,1,True,unique,unique,100,1,4.1,
+G2,Knights and knaves (6),hybrid,2,True,unique,unique,100,1,3.9,
+G2,Knights and knaves (6),monolith,1,False,multiple,unique,33,1,2.0,"status multiple, expected unique"
+G2,Knights and knaves (6),monolith,2,False,multiple,unique,33,1,1.9,"status multiple, expected unique"
+G3,Report deadlines,hybrid,1,False,unique,unique,0,1,2.5,solution differs (0% of values correct)
+G3,Report deadlines,hybrid,2,False,unique,unique,0,1,2.5,solution differs (0% of values correct)
+G3,Report deadlines,monolith,1,True,unique,unique,100,1,2.0,
+G3,Report deadlines,monolith,2,True,unique,unique,100,1,2.1,
+G4,Cousins' ages,hybrid,1,True,unique,unique,100,1,3.0,
+G4,Cousins' ages,hybrid,2,True,unique,unique,100,1,2.9,
+G4,Cousins' ages,monolith,1,False,unique,unique,60,1,3.6,solution differs (60% of values correct)
+G4,Cousins' ages,monolith,2,False,unique,unique,60,1,3.5,solution differs (60% of values correct)
+G5,Family ages,hybrid,1,True,unique,unique,100,1,2.4,
+G5,Family ages,hybrid,2,True,unique,unique,100,1,2.4,
+G5,Family ages,monolith,1,False,none,unique,0,1,4.6,"status none, expected unique"
+G5,Family ages,monolith,2,False,unique,unique,80,1,4.5,solution differs (80% of values correct)

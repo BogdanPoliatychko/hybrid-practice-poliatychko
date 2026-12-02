@@ -1,0 +1,24 @@
+{
+ "problem": "G5",
+ "pipeline": "monolith",
+ "run": 2,
+ "model": "qwen2.5:3b",
+ "timestamp": "2026-11-23T21:39:43",
+ "answer": {
+  "status": "unique",
+  "solution": {
+   "Paraska": 14,
+   "Raisa": 36,
+   "Semen": 44,
+   "Tymofii": 12,
+   "Uliana": 6
+  },
+  "objective": 14
+ },
+ "trace": {
+  "reasoning": "Let's denote the current ages of Tymofii, Uliana, Raisa, Semen, and Paraska as T, U, R, S, and P respectively. From the conditions, we have the following equations and constraints:\n1. T = 2U\n2. R = T + 24\n3. 8(R - 8) = 7(T - 8)\n4. S + R = 90 + 10 (since in five years, their ages will add up to 90)\n5. P = R - 22\n6. P = 22 - 8 (since Paraska was 22 years old when Raisa was born)\nFrom condition 5, we get P = 14. Using condition 6, we get R = 36. Using condition 2, we get T = 12. Using condition 1, we get U = 6. Using condition 3, we get 8(36 - 8) = 7(12 - 8) which is true. Using condition 4, we get S + 36 = 90 + 10, so S = 44. Finally, using condition 5, we get R = 36, which is consistent with all conditions. Therefore, the solution is unique and the ages are: Paraska 14, Raisa 36, Semen 44, Tymofii 12, Uliana 6. The solution is optimal as it satisfies all conditions and is the smallest possible solution given the constraints."
+ },
+ "error": null,
+ "seconds": 4.5,
+ "llm_calls": 1
+}

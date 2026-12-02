@@ -1,0 +1,24 @@
+{
+ "problem": "G4",
+ "pipeline": "monolith",
+ "run": 2,
+ "model": "qwen2.5:3b",
+ "timestamp": "2026-11-23T21:39:29",
+ "answer": {
+  "status": "unique",
+  "solution": {
+   "Anhelina": 17,
+   "Borys": 11,
+   "Valeriia": 8,
+   "Hryhorii": 5,
+   "Diana": 11
+  },
+  "objective": null
+ },
+ "trace": {
+  "reasoning": "Given the conditions, let's deduce the ages of each cousin. From condition 1, Borys is 6 years older than Diana. From condition 2, Hryhorii is the youngest. From condition 3, Valeriia is younger than Diana. Let's start by assigning the youngest age to Hryhorii. Since Hryhorii is the youngest, he must be 5 years old (the smallest age). Valeriia is younger than Diana, so Valeriia must be 8 years old (the next smallest age after Hryhorii). Borys is 6 years older than Diana, so Diana must be 11 years old (since Valeriia is 8 and Borys is 6 years older). This leaves Anhelina with the age of 17. Let's check if this satisfies all conditions: Borys (17-6=11) is 6 years older than Diana (11), Hryhorii (5) is the youngest, Valeriia (8) is younger than Diana (11), and Anhelina (17) is the oldest. All conditions are satisfied. Therefore, the solution is unique."
+ },
+ "error": null,
+ "seconds": 3.5,
+ "llm_calls": 1
+}

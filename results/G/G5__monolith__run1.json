@@ -1,0 +1,18 @@
+{
+ "problem": "G5",
+ "pipeline": "monolith",
+ "run": 1,
+ "model": "qwen2.5:3b",
+ "timestamp": "2026-11-23T21:39:38",
+ "answer": {
+  "status": "none",
+  "solution": {},
+  "objective": null
+ },
+ "trace": {
+  "reasoning": "Let's denote the current ages of Tymofii, Uliana, Raisa, Semen, and Paraska as T, U, R, S, and P respectively. From the conditions, we have the following equations and constraints:\n1. T = 2U\n2. R = T + 24\n3. 8(R - 8) = 7(T - 8)\n4. S + R = 90 + 10 (since in 5 years, their ages will add up to 90)\n5. P = R - 22\n6. P = 22 - (R - 24)\nSolving these equations step by step:\nFrom condition 3: 8R - 64 = 7T - 56 => 8R = 7T + 8 => T = (8R - 8)/7\nFrom condition 1: T = 2U => U = T/2\nFrom condition 2: R = T + 24 => R = (8R - 8)/7 + 24 => 7R = 8R - 8 + 168 => R = 160/7 => R = 24\nFrom condition 4: S + R = 90 + 10 => S + 24 = 100 => S = 76\nFrom condition 5: P = R - 22 => P = 24 - 22 => P = 2\nFrom condition 6: P = 22 - (R - 24) => 2 = 22 - (24 - 24) => 2 = 22 - 22 => 2 = 0 (contradiction)\nTherefore, no solution satisfies all conditions. The status is 'none'."
+ },
+ "error": null,
+ "seconds": 4.6,
+ "llm_calls": 1
+}

@@ -1,0 +1,77 @@
+{
+ "problem": "G5",
+ "pipeline": "hybrid",
+ "run": 2,
+ "model": "qwen2.5:3b",
+ "timestamp": "2026-11-23T21:39:50",
+ "answer": {
+  "status": "unique",
+  "solution": {
+   "Paraska": 58,
+   "Raisa": 36,
+   "Semen": 44,
+   "Tymofii": 12,
+   "Uliana": 6
+  },
+  "objective": null
+ },
+ "trace": {
+  "attempts": [
+   {
+    "ir": {
+     "world_facts": [
+      "Ages are positive whole numbers."
+     ],
+     "mapping": {},
+     "variables": {
+      "Paraska": [
+       1,
+       120
+      ],
+      "Raisa": [
+       1,
+       120
+      ],
+      "Semen": [
+       1,
+       120
+      ],
+      "Tymofii": [
+       1,
+       120
+      ],
+      "Uliana": [
+       1,
+       120
+      ]
+     },
+     "all_different": [],
+     "constraints": [
+      "Tymofii == Uliana * 2",
+      "Raisa == Tymofii + 24",
+      "(Raisa - 8) == 7 * (Tymofii - 8)",
+      "(Semen + 5) + (Raisa + 5) == 90",
+      "Paraska - Raisa == 22"
+     ]
+    },
+    "errors": []
+   }
+  ],
+  "family": "numeric",
+  "solver": {
+   "status": "unique",
+   "n_solutions": 1,
+   "objective": null,
+   "first_solution": {
+    "Paraska": 58,
+    "Raisa": 36,
+    "Semen": 44,
+    "Tymofii": 12,
+    "Uliana": 6
+   }
+  }
+ },
+ "error": null,
+ "seconds": 2.4,
+ "llm_calls": 1
+}

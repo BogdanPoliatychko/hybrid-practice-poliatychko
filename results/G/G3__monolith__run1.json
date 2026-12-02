@@ -1,0 +1,23 @@
+{
+ "problem": "G3",
+ "pipeline": "monolith",
+ "run": 1,
+ "model": "qwen2.5:3b",
+ "timestamp": "2026-11-23T21:39:16",
+ "answer": {
+  "status": "unique",
+  "solution": {
+   "Finance": "February",
+   "HR": "March",
+   "Sales": "January",
+   "Legal": "April"
+  },
+  "objective": null
+ },
+ "trace": {
+  "reasoning": "Given the conditions, the HR report is due on the 31st of a month. The only month that has a 31st is March. The finance report's due date has the smallest day-of-month number, so it must be due on the 1st. The legal report is due exactly one month after the HR report, so it must be due on the 31st of April. This leaves the sales report due on the 1st of February. The solution is therefore: {Finance: 'February', HR: 'March', Sales: 'January', Legal: 'April'}."
+ },
+ "error": null,
+ "seconds": 2.0,
+ "llm_calls": 1
+}
